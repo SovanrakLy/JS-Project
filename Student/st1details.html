@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Details · Student Info System</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Instrument+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="stdetails.css">
+</head>
+<body>
+  <div class="main">
+
+    <!-- Sidebar -->
+    <div class="left-sidebar">
+      <img src="../logo.webp" width="100" height="100" alt="University logo">
+      <ul>
+        <li><a href="../dashboard/dashboard.html">Dashboard</a></li>
+        <li><a href="../Student/student.html" class="active">Student Lists</a></li>
+        <li><a href="../Att/att.html">Attendance</a></li>
+        <li><a href="../Courses/course.html">Courses</a></li>
+        <li><a href="../teachers/teacher.html">Teachers</a></li>
+      </ul>
+    </div>
+
+    <main class="page">
+      <div class="head">
+        <h1>Student Details</h1>
+        <p>Full record for this student</p>
+      </div>
+
+      <!-- Summary -->
+      <div class="profile">
+        <div class="profile-avatar">T</div>
+        <div>
+          <h2>Tyda</h2>
+          <p>ID 001 · Information Technology · Year 2</p>
+        </div>
+        <span class="badge active">Active</span>
+      </div>
+
+      <!-- Personal -->
+      <section class="form-card">
+        <h2>Personal Information</h2>
+        <dl class="info">
+          <div><dt>Name</dt><dd>Tyda</dd></div>
+          <div><dt>Gender</dt><dd>Female</dd></div>
+          <div><dt>Date of Birth</dt><dd>10/03/2007</dd></div>
+          <div><dt>Phone</dt><dd>012342456</dd></div>
+          <div><dt>Email</dt><dd>tyda@gmail.com</dd></div>
+          <div><dt>Address</dt><dd>Phnom Penh, Cambodia</dd></div>
+        </dl>
+      </section>
+
+      <!-- Family -->
+      <section class="form-card">
+        <h2>Family</h2>
+        <dl class="info">
+          <div><dt>Father's Name</dt><dd>Sok San</dd></div>
+          <div><dt>Mother's Name</dt><dd>San Sok</dd></div>
+        </dl>
+      </section>
+
+      <!-- Academic -->
+      <section class="form-card">
+        <h2>Academic Information</h2>
+        <dl class="info">
+          <div><dt>Student ID</dt><dd>001</dd></div>
+          <div><dt>Major</dt><dd>Information Technology</dd></div>
+          <div><dt>Academic Year</dt><dd>Year 2</dd></div>
+          <div><dt>Student Status</dt><dd>Active</dd></div>
+          <div><dt>Enrollment Date</dt><dd>15/10/2026</dd></div>
+          <div><dt>High School</dt><dd>Phnom Penh High School</dd></div>
+        </dl>
+
+        <div class="actions">
+          <a href="student.html" class="btn-cancel">Back to list</a>
+          <a href="#" class="btn-save">Edit student</a>
+        </div>
+      </section>
+    </main>
+
+  </div>
+</body>
+</html>

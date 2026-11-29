@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dashboard · Student Management</title>
+    <link rel="stylesheet" href="db.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/apexcharts@3.54.1"></script>
+  </head>
+  <body>
+    <div class="main">
+      <!-- Sidebar -->
+      <div class="left-sidebar">
+        <img src="../logo.webp" width="100" height="100" alt="University logo" />
+        <ul>
+          <li><a href="../dashboard/dashboard.html" class="active">Dashboard</a></li>
+          <li><a href="../Student/student.html">Student Lists</a></li>
+          <li><a href="../Att/att.html">Attendance</a></li>
+          <li><a href="../teachers/teachers.html">Teachers</a></li>
+          <li><a href="../Courses/course.html">Courses</a></li>
+        </ul>
+      </div>
+
+      <!-- Main Container -->
+      <main class="card">
+        <!-- Header icons (search, notifications, email, profile) -->
+        <div class="topbar">
+          <input type="search" placeholder="Search">
+          <a href="#" class="material-symbols-outlined">search</a>
+          <span class="spacer"></span>
+          <a href="#"  class="material-symbols-outlined">notifications</a>
+          <a href="#" class="material-symbols-outlined">email</a>
+          <a href="#" class="material-symbols-outlined">person</a>
+        </div>
+
+        <h1>Dashboard</h1>
+
+        <!-- Summary Cards -->
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-icon">
+              <span class="material-symbols-outlined">group</span>
+            </div>
+            <div class="stat-info">
+              <span class="stat-label">Student</span>
+              <span class="stat-value">5</span>
+            </div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-icon">
+              <span class="material-symbols-outlined">interactive_space</span>
+            </div>
+            <div class="stat-info">
+              <span class="stat-label">Teacher</span>
+              <span class="stat-value">5</span>
+            </div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-icon">
+              <span class="material-symbols-outlined">book</span>
+            </div>
+            <div class="stat-info">
+              <span class="stat-label">Courses</span>
+              <span class="stat-value">4</span>
+            </div>
+          </div>
+        </div>
+
+        
+        </div>
+      </main>
+    </div>
+
+ 
+  </body>
+</html>

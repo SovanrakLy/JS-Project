@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Attendance · Student Management</title>
+    <link rel="stylesheet" href="att.css" />
+  </head>
+  <body>
+    <div class="main">
+      <!-- Sidebar -->
+      <div class="left-sidebar">
+        <img src="../logo.webp" width="100" height="100" alt="University logo" />
+        <ul>
+          <li><a href="../dashboard/dashboard.html">Dashboard</a></li>
+          <li><a href="../Student/student.html">Student Lists</a></li>
+          <li><a href="../Att/att.html" class="active">Attendance</a></li>
+          <li><a href="../teachers/teachers.html">Teachers</a></li>
+          <li><a href="../Courses/course.html">Courses</a></li>
+        </ul>
+      </div>
+
+      <!-- Main Container -->
+      <main class="card">
+        <h1>Attendance</h1>
+
+        <section>
+          <div class="bar">
+            <label class="field">
+              Date <input type="date" value="2026-11-12" />
+            </label>
+
+            <label class="field">
+              Course
+              <select>
+                <option>ENG – 101</option>
+                <option>ITE – 101</option>
+                <option>POL – 101</option>
+                <option>MTH – 120</option>
+                <option>KHM – 120</option>
+              </select>
+            </label>
+
+            <span class="spacer"></span>
+            <button class="btn green" type="button">Save attendance</button>
+          </div>
+
+          <div class="filters" role="radiogroup">
+            <label><input type="radio" name="f" checked /><span>All</span></label>
+            <label><input type="radio" name="f" id="f-p" /><span>Present</span></label>
+            <label><input type="radio" name="f" id="f-l" /><span>Late</span></label>
+            <label><input type="radio" name="f" id="f-a" /><span>Absent</span></label>
+            <label><input type="radio" name="f" id="f-u" /><span>Not marked</span></label>
+          </div>
+
+          <div class="wrap">
+            <table>
+              <thead>
+                <tr class="ttop">
+                  <th>Student ID</th>
+                  <th>Name</th>
+                  <th>Gender</th>
+                  <th>Major</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+
+              <tbody>
+                <tr>
+                  <td>001</td>
+                  <td>Tyda</td>
+                  <td>F</td>
+                  <td>IT</td>
+                  <td class="status">
+                    <label><input class="p" type="radio" name="s001" /><span>Present</span></label>
+                    <label><input class="l" type="radio" name="s001" /><span>Late</span></label>
+                    <label><input class="a" type="radio" name="s001" /><span>Absent</span></label>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>002</td>
+                  <td>Dara</td>
+                  <td>M</td>
+                  <td>Accounting</td>
+                  <td class="status">
+                    <label><input class="p" type="radio" name="s002" /><span>Present</span></label>
+                    <label><input class="l" type="radio" name="s002" /><span>Late</span></label>
+                    <label><input class="a" type="radio" name="s002" /><span>Absent</span></label>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>003</td>
+                  <td>Nika</td>
+                  <td>F</td>
+                  <td>English</td>
+                  <td class="status">
+                    <label><input class="p" type="radio" name="s003" /><span>Present</span></label>
+                    <label><input class="l" type="radio" name="s003" /><span>Late</span></label>
+                    <label><input class="a" type="radio" name="s003" /><span>Absent</span></label>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>004</td>
+                  <td>Rothana</td>
+                  <td>M</td>
+                  <td>Business</td>
+                  <td class="status">
+                    <label><input class="p" type="radio" name="s004" /><span>Present</span></label>
+                    <label><input class="l" type="radio" name="s004" /><span>Late</span></label>
+                    <label><input class="a" type="radio" name="s004" /><span>Absent</span></label>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>005</td>
+                  <td>Rath</td>
+                  <td>M</td>
+                  <td>Computer Science</td>
+                  <td class="status">
+                    <label><input class="p" type="radio" name="s005" /><span>Present</span></label>
+                    <label><input class="l" type="radio" name="s005" /><span>Late</span></label>
+                    <label><input class="a" type="radio" name="s005" /><span>Absent</span></label>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <div class="totals" aria-live="polite">
+          <div class="tp">Present<b></b></div>
+          <div class="tl">Late<b></b></div>
+          <div class="ta">Absent<b></b></div>
+          <div class="tt">Students<b></b></div>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>
